@@ -1,0 +1,23 @@
+$html = view('auth.login_user')->render();
+
+echo "=== TESTING LINKS ===\n\n";
+
+if (strpos($html, 'href="http://127.0.0.1:8000/register"') !== false) {
+    echo "✅ Register: Found\n";
+} else {
+    echo "❌ Register: NOT FOUND\n";
+}
+
+if (strpos($html, 'href="http://127.0.0.1:8000/forgot-password"') !== false) {
+    echo "✅ Forgot Password: Found\n";
+} else {
+    echo "❌ Forgot Password: NOT FOUND\n";
+}
+
+if (strpos($html, 'href="http://127.0.0.1:8000/admin/login"') !== false) {
+    echo "✅ Admin Login: Found\n";
+} else {
+    echo "❌ Admin Login: NOT FOUND\n";
+}
+
+exit;

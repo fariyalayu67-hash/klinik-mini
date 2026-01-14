@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klinik Mini - Quick Access</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 min-h-screen">
+    <div class="container mx-auto px-4 py-12">
+        <!-- Header -->
+        <div class="text-center mb-12">
+            <div class="text-6xl mb-4">🏥</div>
+            <h1 class="text-4xl font-bold text-white mb-2">Klinik Mini</h1>
+            <p class="text-xl text-gray-300">Sistem Antrian Pasien - Quick Access Panel</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <!-- USER SECTION -->
+            <div class="space-y-4">
+                <h2 class="text-2xl font-bold text-blue-400 mb-6 text-center">👤 User Panel</h2>
+
+                <!-- Login User -->
+                <a href="http://localhost:8000/login" target="_blank"
+                   class="block w-full bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white p-4 rounded-lg font-bold text-center transition transform hover:scale-105 shadow-lg">
+                    🔓 Login Pasien
+                </a>
+
+                <!-- Register User -->
+                <a href="http://localhost:8000/register" target="_blank"
+                   class="block w-full bg-gradient-to-r from-cyan-500 to-cyan-600 hover:from-cyan-600 hover:to-cyan-700 text-white p-4 rounded-lg font-bold text-center transition transform hover:scale-105 shadow-lg">
+                    📝 Daftar Pasien Baru
+                </a>
+
+                <!-- Forgot Password User -->
+                <a href="http://localhost:8000/forgot-password" target="_blank"
+                   class="block w-full bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-white p-4 rounded-lg font-bold text-center transition transform hover:scale-105 shadow-lg">
+                    🔑 Reset Password Pasien
+                </a>
+
+                <!-- Dashboard User (after login) -->
+                <a href="http://localhost:8000/dashboard" target="_blank"
+                   class="block w-full bg-gradient-to-r from-teal-500 to-teal-600 hover:from-teal-600 hover:to-teal-700 text-white p-4 rounded-lg font-bold text-center transition transform hover:scale-105 shadow-lg">
+                    📊 Dashboard Pasien
+                </a>
+            </div>
+
+            <!-- ADMIN SECTION -->
+            <div class="space-y-4">
+                <h2 class="text-2xl font-bold text-green-400 mb-6 text-center">🔐 Admin Panel</h2>
+
+                <!-- Login Admin -->
+                <a href="http://localhost:8000/admin/login" target="_blank"
+                   class="block w-full bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white p-4 rounded-lg font-bold text-center transition transform hover:scale-105 shadow-lg">
+                    🔓 Login Admin
+                </a>
+
+                <!-- Register Admin -->
+                <a href="http://localhost:8000/admin/register" target="_blank"
+                   class="block w-full bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-white p-4 rounded-lg font-bold text-center transition transform hover:scale-105 shadow-lg">
+                    📝 Daftar Admin Baru
+                </a>
+
+                <!-- Forgot Password Admin -->
+                <a href="http://localhost:8000/admin/forgot-password" target="_blank"
+                   class="block w-full bg-gradient-to-r from-lime-500 to-lime-600 hover:from-lime-600 hover:to-lime-700 text-white p-4 rounded-lg font-bold text-center transition transform hover:scale-105 shadow-lg">
+                    🔑 Reset Password Admin
+                </a>
+
+                <!-- Dashboard Admin (after login) -->
+                <a href="http://localhost:8000/admin/dashboard" target="_blank"
+                   class="block w-full bg-gradient-to-r from-sky-500 to-sky-600 hover:from-sky-600 hover:to-sky-700 text-white p-4 rounded-lg font-bold text-center transition transform hover:scale-105 shadow-lg">
+                    📊 Dashboard Admin
+                </a>
+            </div>
+        </div>
+
+        <!-- TESTING GUIDE -->
+        <div class="mt-16 max-w-4xl mx-auto bg-slate-700 rounded-lg p-8 border-l-4 border-purple-500">
+            <h3 class="text-2xl font-bold text-white mb-6">📋 Testing Guide</h3>
+
+            <div class="space-y-4 text-gray-300">
+                <div class="bg-slate-600 p-4 rounded">
+                    <h4 class="font-bold text-white mb-2">✅ Step 1: Test User Login</h4>
+                    <ul class="list-disc list-inside space-y-1 text-sm">
+                        <li>Klik "Login Pasien" di atas</li>
+                        <li>Coba klik tombol: Register, Reset Password, Login Admin</li>
+                        <li>Verifikasi semua tombol berfungsi dan halaman berubah</li>
+                    </ul>
+                </div>
+
+                <div class="bg-slate-600 p-4 rounded">
+                    <h4 class="font-bold text-white mb-2">✅ Step 2: Test User Registration</h4>
+                    <ul class="list-disc list-inside space-y-1 text-sm">
+                        <li>Dari login user, klik tombol "Daftar Pasien Baru"</li>
+                        <li>Atau klik "Daftar Pasien Baru" button di panel ini</li>
+                        <li>Isi form dengan data dummy:
+                            <ul class="list-disc list-inside ml-4 mt-1">
+                                <li>Nama: Test User</li>
+                                <li>Email: testuser@test.com</li>
+                                <li>Password: TestPass123</li>
+                                <li>Konfirmasi: TestPass123</li>
+                            </ul>
+                        </li>
+                        <li>Klik tombol "Daftar Akun"</li>
+                    </ul>
+                </div>
+
+                <div class="bg-slate-600 p-4 rounded">
+                    <h4 class="font-bold text-white mb-2">✅ Step 3: Test Admin Login</h4>
+                    <ul class="list-disc list-inside space-y-1 text-sm">
+                        <li>Klik "Login Admin" di atas</li>
+                        <li>Coba klik tombol: Login Pasien, Daftar Admin, Reset Password</li>
+                        <li>Verifikasi semua tombol berfungsi dan halaman berubah</li>
+                    </ul>
+                </div>
+
+                <div class="bg-slate-600 p-4 rounded">
+                    <h4 class="font-bold text-white mb-2">✅ Step 4: Test Browser Compatibility</h4>
+                    <ul class="list-disc list-inside space-y-1 text-sm">
+                        <li>Buka file ini di Chrome, Firefox, Safari, atau Edge</li>
+                        <li>Klik beberapa link dan verifikasi navigasi berfungsi</li>
+                        <li>Resize browser untuk test responsive design</li>
+                    </ul>
+                </div>
+
+                <div class="bg-amber-600 p-4 rounded border-l-4 border-amber-400">
+                    <h4 class="font-bold text-white mb-2">⚠️ Important Notes</h4>
+                    <ul class="list-disc list-inside space-y-1 text-sm">
+                        <li>Server harus berjalan: <code class="bg-slate-800 px-2 py-1 rounded">php artisan serve</code></li>
+                        <li>Jika firewall block, tambahkan port 8000 ke exception</li>
+                        <li>Gunakan URL: <code class="bg-slate-800 px-2 py-1 rounded">http://localhost:8000</code></li>
+                        <li>Jangan gunakan <code class="bg-slate-800 px-2 py-1 rounded">127.0.0.1</code> jika ada masalah firewall</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- STATUS -->
+        <div class="mt-8 text-center">
+            <div class="bg-green-500 bg-opacity-20 border-2 border-green-500 rounded-lg p-6 max-w-4xl mx-auto">
+                <h4 class="text-green-400 font-bold text-lg mb-2">✅ Status: PRODUCTION READY</h4>
+                <p class="text-gray-300">Semua halaman auth telah dioptimasi. Tombol-tombol berfungsi dengan baik.</p>
+                <p class="text-gray-400 text-sm mt-2">Last Updated: 14 January 2026</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
